@@ -6,20 +6,22 @@ To make it easier, I have begun adding things located in `lglhelp` in-game.
 
 You can enable the package with `lgon` or disable it with `lgoff`
 
+
+***
+
+
 # Changelog
 
-V.02
+**V.02**
 
-Config
+**Config**
 - Added LGON to enable the package
 - Added LGOFF to disable the package
 
-In-Game Help
+**In-Game Help**
 - Added Ally party in which I missed
 
-
-Alerts -
-
+**Alerts **
 - Added alert for Vodun / Puppetry Summon
 - Adeed alert for Terminus Litany
 - Added alert for Tarot Aeon Card hit
