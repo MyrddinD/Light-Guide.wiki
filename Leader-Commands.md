@@ -8,3 +8,12 @@ _**All of these commands should be written in party exactly how listed here.**_
                           actions while in transit.
 
 **Shield** - This will alert your group that damage is incoming and to shield / reflect / go defensive.
+
+**Block direction** - This will alert the group to block and what direction, it will then remind them of the alias to do this command.
+
+**Unblock** - This will alert the party to unblock and integrates well with those who have auto-unblock on command.
+
+**Enemies list** - This will relay the enemy list to your party and alert them to enemy the list.
+
+**Regroup** or **On me** or **Come** - This will alert the group that you are split and need to regroup, if using the alias`grp` it will have you walk
+                                       to the party leader.
