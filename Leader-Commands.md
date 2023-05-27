@@ -2,4 +2,4 @@
 
 _**All of these commands should be written in party exactly how listed here.**_
 
-** Balance / On balance - **  This will ask the group to remain on balance while the party leader readies everyone to move.
+**Balance** or **On balance** - This will ask the group to remain on balance while the party leader readies everyone to move.
